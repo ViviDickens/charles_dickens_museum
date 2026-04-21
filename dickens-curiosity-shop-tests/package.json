@@ -1,15 +1,14 @@
 {
-  "name": "dickens-shop-tests",
+  "name": "dickens-curiosity-shop-tests",
   "version": "1.0.0",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:mobile": "playwright test --project=mobile-chrome",
+    "report": "playwright show-report"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "devDependencies": {
-    "@playwright/test": "^1.54.2"
+    "@playwright/test": "^1.50.0",
+    "typescript": "^5.0.0"
   }
 }

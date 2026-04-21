@@ -1,0 +1,227 @@
+# Page snapshot
+
+```yaml
+- link " MENU":
+  - /url: "#"
+- link:
+  - /url: https://dickensmuseum.com
+- link "Basket":
+  - /url: /cart
+- link "Open Wednesday to Sunday 10am - 5pm (last entry 4pm). Also, open Bank Holiday Mondays.":
+  - /url: https://dickensmuseum.com/pages/admissions
+- link " MENU":
+  - /url: "#"
+- link:
+  - /url: https://dickensmuseum.com
+- link "Basket":
+  - /url: /cart
+- list:
+  - listitem:
+    - link:
+      - /url: /pages/admissions
+    - link "Visit Us":
+      - /url: /pages/admissions
+  - listitem:
+    - link "Upcoming Event":
+      - /url: https://dickensmuseum.com/blogs/all-events/extra-ordinary-women
+      - img "Upcoming Event"
+    - link "Find Out More":
+      - /url: https://dickensmuseum.com/blogs/all-events/extra-ordinary-women
+- list:
+  - listitem: "1"
+  - listitem: "2"
+- heading "Welcome to 48 Doughty Street, the London home of Charles Dickens." [level=1]
+- link "A family looking at items in the Charles Dickens Museum Visiting Us Everything you need to know before you visit":
+  - /url: /pages/admissions
+  - img "A family looking at items in the Charles Dickens Museum"
+  - text: Visiting Us Everything you need to know before you visit
+- link "Text graphic stating, 'Showtime!' the new exhibition at the Charles Dickens Museum Extra/Ordinary Women A new temporary exhibition opens 11th February 2026":
+  - /url: https://dickensmuseum.com/blogs/all-events/extra-ordinary-women
+  - img "Text graphic stating, 'Showtime!' the new exhibition at the Charles Dickens Museum"
+  - text: Extra/Ordinary Women A new temporary exhibition opens 11th February 2026
+- link "A Dickens's Dream Jigsaw Our Online Shop Find the perfect gift, inspired by Charles Dickens":
+  - /url: /pages/curiosity-shop
+  - img "A Dickens's Dream Jigsaw"
+  - text: Our Online Shop Find the perfect gift, inspired by Charles Dickens
+- link "An image of Dickens's early poetry. Collections Online Explore our incredible collection online":
+  - /url: https://www.collections.dickensmuseum.com/home
+  - img "An image of Dickens's early poetry."
+  - text: Collections Online Explore our incredible collection online
+- link "A group of people visiting the museum Museum Membership Become a member and help preserve our collection":
+  - /url: https://dickensmuseum.com/pages/friends
+  - img "A group of people visiting the museum"
+  - text: Museum Membership Become a member and help preserve our collection
+- link "An image of the Artful tearoom The Artful Tearoom Enjoy a moment of peace in our tearoom":
+  - /url: https://dickensmuseum.com/pages/charles-dickens-museum-artful-tearoom
+  - img "An image of the Artful tearoom"
+  - text: The Artful Tearoom Enjoy a moment of peace in our tearoom
+- link "A group visiting the museum Group Visits Arrange a smooth visit for 10+ people":
+  - /url: https://dickensmuseum.com/pages/group-bookings
+  - img "A group visiting the museum"
+  - text: Group Visits Arrange a smooth visit for 10+ people
+- link "The front door of the Charles Dickens Museum Accessibility Everything you need to know for your access needs":
+  - /url: https://dickensmuseum.com/pages/accessibility-details
+  - img "The front door of the Charles Dickens Museum"
+  - text: Accessibility Everything you need to know for your access needs
+- heading "Events & Exhibitions" [level=2]:
+  - link "Events & Exhibitions":
+    - /url: /blogs/all-events
+- link "View all →":
+  - /url: /blogs/all-events
+- link:
+  - /url: /blogs/all-events/a-guided-evening-tour-of-the-museum
+- heading "Literary House Guided Tour" [level=5]:
+  - link "Literary House Guided Tour":
+    - /url: /blogs/all-events/a-guided-evening-tour-of-the-museum
+- link "Regular Guided Tour - Multiple Dates":
+  - /url: /blogs/all-events/a-guided-evening-tour-of-the-museum
+  - paragraph:
+    - strong: Regular Guided Tour -
+    - text: Multiple Dates
+- link:
+  - /url: /blogs/all-events/lillian-nayder-talk-catherine-dickens
+- heading "Exhibition Talk - Lillian Nayder on Catherine Dickens" [level=5]:
+  - link "Exhibition Talk - Lillian Nayder on Catherine Dickens":
+    - /url: /blogs/all-events/lillian-nayder-talk-catherine-dickens
+- link "Free Hybrid Talk - 30th April 2026":
+  - /url: /blogs/all-events/lillian-nayder-talk-catherine-dickens
+  - paragraph:
+    - strong: Free Hybrid Talk
+    - text: "- 30th April 2026"
+- link:
+  - /url: /blogs/all-events/exhibition-talk-lucinda-dickens-hawksley-on-mamie-dickens
+- heading "Exhibition Talk - Lucinda Dickens Hawksley on Mamie Dickens" [level=5]:
+  - link "Exhibition Talk - Lucinda Dickens Hawksley on Mamie Dickens":
+    - /url: /blogs/all-events/exhibition-talk-lucinda-dickens-hawksley-on-mamie-dickens
+- link "Free Hybrid Talk - 7th May 2026":
+  - /url: /blogs/all-events/exhibition-talk-lucinda-dickens-hawksley-on-mamie-dickens
+  - paragraph:
+    - strong: Free Hybrid Talk
+    - text: "- 7th May 2026"
+- heading "Oliver Twist" [level=1]:
+  - link "Oliver Twist":
+    - /url: /collections/oliver-twist
+- link "13":
+  - /url: /collections/oliver-twist
+- link "\"Please Sir\" Oliver Twist Bowl":
+  - /url: /collections/oliver-twist/products/please-sir-i-want-some-more-bowl
+  - img "\"Please Sir\" Oliver Twist Bowl"
+- link "\"Please Sir\" Oliver Twist Bowl":
+  - /url: /collections/oliver-twist/products/please-sir-i-want-some-more-bowl
+- text: £29.00
+- link "\"Please Sir\" Oliver Twist Mug":
+  - /url: /collections/oliver-twist/products/please-sir-i-want-some-more-mug
+  - img "\"Please Sir\" Oliver Twist Mug"
+- link "\"Please Sir\" Oliver Twist Mug":
+  - /url: /collections/oliver-twist/products/please-sir-i-want-some-more-mug
+- text: £18.00
+- heading "News" [level=2]:
+  - link "News":
+    - /url: /blogs/news
+- link "View all →":
+  - /url: /blogs/news
+- link:
+  - /url: /blogs/news/spring-2026-programme-launch
+- heading "Spring Summer 2026 programme launch" [level=5]:
+  - link "Spring Summer 2026 programme launch":
+    - /url: /blogs/news/spring-2026-programme-launch
+- text: March 30, 2026
+- link:
+  - /url: /blogs/news/national-lottery-open-week-2026
+- heading "National Lottery Open Week 2026" [level=5]:
+  - link "National Lottery Open Week 2026":
+    - /url: /blogs/news/national-lottery-open-week-2026
+- text: February 23, 2026
+- link:
+  - /url: /blogs/news/her-majesty-the-queen-visits-the-charles-dickens-museum
+- heading "Her Majesty The Queen Visits the Charles Dickens Museum" [level=5]:
+  - link "Her Majesty The Queen Visits the Charles Dickens Museum":
+    - /url: /blogs/news/her-majesty-the-queen-visits-the-charles-dickens-museum
+- text: March 28, 2025
+- heading "Instagram" [level=2]
+- text: Follow
+- link "@dickensmuseum ":
+  - /url: https://instagram.com/dickensmuseum
+- emphasis
+- contentinfo:
+  - link "Back to the top ":
+    - /url: "#toolbar"
+  - text: "Sign up to our mailing list:"
+  - textbox "Email address"
+  - button "Sign up"
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://twitter.com/#!/DickensMuseum
+    - listitem:
+      - link "":
+        - /url: http://www.facebook.com/pages/The-Charles-Dickens-Museum/168328346517391
+    - listitem:
+      - link "TripAdviser":
+        - /url: http://www.tripadvisor.co.uk/Attraction_Review-g186338-d188889-Reviews-The_Charles_Dickens_Museum-London_England.html
+        - img "TripAdviser"
+    - listitem:
+      - link "":
+        - /url: https://open.spotify.com/show/3eHu4Yr1NEnNaRf7KRtdCN?si=c005e2fc0c19422c
+    - listitem:
+      - link "":
+        - /url: https://www.youtube.com/channel/UCxmamN1qBqKSAgK9e14IlhA
+    - listitem:
+      - link "":
+        - /url: https://instagram.com/dickensmuseum
+  - paragraph: Charles Dickens Museum 48-49 Doughty Street, London, WC1N 2LX Dickens House & Dickens House Fund, Charity number 212172
+  - text: "T: +44(0)20 7405 2127 E:"
+  - link "info@dickensmuseum.com":
+    - /url: mailto:info@dickensmuseum.com
+  - paragraph
+  - paragraph
+  - list:
+    - listitem:
+      - link "Donate":
+        - /url: /pages/donations-1
+    - listitem:
+      - link "About Us":
+        - /url: /pages/about-us
+    - listitem:
+      - link "Contact Us":
+        - /url: /pages/contact
+    - listitem:
+      - link "Vacancies":
+        - /url: /pages/vacancies-at-the-dickens-museum
+    - listitem:
+      - link "Museum Hire":
+        - /url: /pages/museum-hire
+    - listitem:
+      - link "Terms of Service":
+        - /url: /policies/terms-of-service
+    - listitem:
+      - link "Refund policy":
+        - /url: /policies/refund-policy
+    - listitem:
+      - link "Request Personal Data":
+        - /url: /pages/request-personal-data
+  - list:
+    - listitem:
+      - link "Accessibility":
+        - /url: /pages/accessibility-details
+    - listitem:
+      - link "Museum Hire terms":
+        - /url: /pages/terms-conditions
+    - listitem:
+      - link "Terms & Privacy":
+        - /url: /pages/policy-documents
+    - listitem:
+      - link "Returns":
+        - /url: /pages/returns
+  - text: Copyright © 2026 Charles Dickens Museum
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+  - img
+```
