@@ -16,11 +16,11 @@ export class HomePage {
 
   constructor(page: Page) {
     this.page              = page;
-    this.logo              = page.locator('img[src*="logo.png"]');
+    this.logo              = page.locator('div.logo img');
     this.navMenu           = page.locator('nav, header');
     this.navLinks          = page.locator('header a, nav a');
     this.basketLink        = page.getByRole('link', { name: /basket/i });
-    this.heroHeading       = page.locator('h1');
+    this.heroHeading       = page.locator('h1').first();
     this.featuredCards     = page.locator('a').filter({ hasText: /Visiting Us|Exhibition|Shop|Collections|Membership|Tearoom/i });
     this.slideshow         = page.locator('[class*="slideshow"], [class*="slide"]');
     this.footer            = page.locator('footer');
