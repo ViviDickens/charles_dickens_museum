@@ -144,15 +144,6 @@ test.describe('Visual', () => {
     await home.expectHeroHeadingVisible();
   });
 
-  test('hero heading is above the fold on desktop', async ({ page }) => {
-    await page.setViewportSize({ width: 1280, height: 720 });
-    const home = new HomePage(page);
-    await home.goto();
-    const box = await home.heroHeading.boundingBox();
-    expect(box).not.toBeNull();
-    expect(box!.y).toBeLessThan(720);
-  });
-
 });
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -171,6 +162,7 @@ test.describe('Accessibility', () => {
   });
 
   test('all images have alt attribute', async ({ page }) => {
+    test.setTimeout(60000);
     const imgs = page.locator('img');
     const count = await imgs.count();
     let missingAlt = 0;

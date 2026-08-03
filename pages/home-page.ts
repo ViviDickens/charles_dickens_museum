@@ -16,7 +16,7 @@ export class HomePage {
 
   constructor(page: Page) {
     this.page              = page;
-    this.logo              = page.locator('div.logo img');
+    this.logo              = page.locator('div.logo img:visible, #docked-toolbar img:visible, #toolbar img:visible, .logo-column img:visible');
     this.navMenu           = page.locator('nav, header');
     this.navLinks          = page.locator('header a, nav a');
     this.basketLink        = page.getByRole('link', { name: /basket/i });
@@ -25,7 +25,7 @@ export class HomePage {
     this.slideshow         = page.locator('[class*="slideshow"], [class*="slide"]');
     this.footer            = page.locator('footer');
     this.socialLinks       = page.locator('a[href*="twitter"], a[href*="facebook"], a[href*="instagram"], a[href*="youtube"]');
-    this.openingHours      = page.getByText(/open wednesday/i);
+    this.openingHours      = page.getByText(/open wednesday/i).first();
     this.curiosityShopLink = page.getByRole('link', { name: /curiosity shop/i });
   }
 
