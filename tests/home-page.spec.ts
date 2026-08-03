@@ -122,12 +122,15 @@ test.describe('Navigation', () => {
 
 test.describe('Visual', () => {
 
-  test('renders correctly on desktop', async ({ page }) => {
+  test('renders correctly on desktop', async ({ page }, testInfo) => {
     await page.setViewportSize({ width: 1280, height: 720 });
     const home = new HomePage(page);
     await home.goto();
     await home.expectHeroHeadingVisible();
     await home.expectNavVisible();
+
+    const snapshot = await home.takeSnapshot();
+    await testInfo.attach('homepage-desktop', { body: snapshot, contentType: 'image/png' });
   });
 
   test('renders correctly on mobile', async ({ page }) => {
