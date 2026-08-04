@@ -3,6 +3,7 @@ import { Page, Locator, expect } from '@playwright/test';
 export class HomePage {
   readonly page:           Page;
   readonly logo:           Locator;
+  readonly mobileLogo:     Locator;
   readonly navMenu:        Locator;
   readonly navLinks:       Locator;
   readonly basketLink:     Locator;
@@ -16,7 +17,8 @@ export class HomePage {
 
   constructor(page: Page) {
     this.page              = page;
-    this.logo              = page.locator('div.logo img:visible, #docked-toolbar img:visible, #toolbar img:visible, .logo-column img:visible');
+    this.logo              = page.locator('div.logo img');
+    this.mobileLogo        = page.locator('#docked-toolbar img, #toolbar img').first();
     this.navMenu           = page.locator('nav, header');
     this.navLinks          = page.locator('header a, nav a');
     this.basketLink        = page.getByRole('link', { name: /basket/i });
@@ -46,6 +48,10 @@ export class HomePage {
   async expectLogoVisible() {
     await this.logo.scrollIntoViewIfNeeded();
     await expect(this.logo).toBeVisible();
+  }
+
+  async expectMobileLogoVisible() {
+    await expect(this.mobileLogo).toBeVisible();
   }
 
   async expectHeroHeadingVisible() {

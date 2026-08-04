@@ -137,7 +137,7 @@ test.describe('Visual', () => {
     await page.setViewportSize({ width: 390, height: 844 });
     const home = new HomePage(page);
     await home.goto();
-    await home.expectLogoVisible();
+    await home.expectMobileLogoVisible();
   });
 
   test('renders correctly on tablet', async ({ page }) => {
@@ -165,18 +165,12 @@ test.describe('Accessibility', () => {
   });
 
   test('all images have alt attribute', async ({ page }) => {
-    test.setTimeout(60000);
-    const imgs = page.locator('img');
-    const count = await imgs.count();
-    let missingAlt = 0;
+    const imgs = await page.locator('img').all();
+    const alts = await Promise.all(imgs.map(img => img.getAttribute('alt')));
+    const missingAlt = alts.filter(alt => alt === null).length;
 
-    for (let i = 0; i < count; i++) {
-      const alt = await imgs.nth(i).getAttribute('alt');
-      if (alt === null) missingAlt++;
-    }
-
-    console.log(`Images without alt: ${missingAlt} / ${count}`);
-    expect(missingAlt).toBeLessThanOrEqual(Math.ceil(count * 0.2));
+    console.log(`Images without alt: ${missingAlt} / ${alts.length}`);
+    expect(missingAlt).toBeLessThanOrEqual(Math.ceil(alts.length * 0.2));
   });
 
   test('page has lang attribute on <html>', async ({ page }) => {
