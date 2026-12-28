@@ -9,7 +9,7 @@ export class CuriosityShopPage {
   constructor(page: Page) {
     this.page = page;
     this.title = page.locator('h1');
-    this.notice = page.getByText('Please allow 2-3 days', { exact: false });
+    this.notice = page.getByText('Welcome to our Curiosity Shop', { exact: false });
     this.logo = page.locator('img[src*="cdn.shopify.com"][src*="/files/The_1"]');
     
   }

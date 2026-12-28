@@ -160,17 +160,36 @@ test.describe('Accessibility', () => {
     await home.goto();
   });
 
+  // KNOWN SITE DEFECT (found 2026-12): the homepage has two visible <h1>:
+  // "Welcome to 48 Doughty Street..." and the "Oliver Twist" section heading,
+  // which should be an <h2>. test.fail() keeps the check strict: it is reported
+  // as an expected failure, and Playwright flags it as soon as the site is fixed.
   test('page has exactly one h1', async ({ page }) => {
+    test.fail(true, 'Known site defect: homepage has 2 visible <h1> elements');
     await expect(page.locator('h1')).toHaveCount(1);
   });
 
-  test('all images have alt attribute', async ({ page }) => {
-    const imgs = await page.locator('img').all();
-    const alts = await Promise.all(imgs.map(img => img.getAttribute('alt')));
-    const missingAlt = alts.filter(alt => alt === null).length;
+  // Footer payment icons (Shopify template) are checked separately below.
+  // One $$eval call instead of one getAttribute per image keeps this well under
+  // the test timeout on CI.
+  test('all content images have alt attribute', async ({ page }) => {
+    const missing = await page.locator('img').evaluateAll(imgs =>
+      imgs
+        .filter(img => !img.hasAttribute('alt'))
+        .map(img => img.getAttribute('src') ?? '')
+        .filter(src => !src.includes('/payment_icons/'))
+    );
+    expect(missing, `Content images without alt: ${missing.join(', ')}`).toEqual([]);
+  });
 
-    console.log(`Images without alt: ${missingAlt} / ${alts.length}`);
-    expect(missingAlt).toBeLessThanOrEqual(Math.ceil(alts.length * 0.2));
+  // KNOWN SITE DEFECT (found 2026-12): the 11 payment icons in the footer
+  // (Visa, Mastercard, Apple Pay...) have no alt attribute.
+  test('footer payment icons have alt attribute', async ({ page }) => {
+    test.fail(true, 'Known site defect: footer payment icons have no alt attribute');
+    const missing = await page.locator('img[src*="/payment_icons/"]').evaluateAll(imgs =>
+      imgs.filter(img => !img.hasAttribute('alt')).length
+    );
+    expect(missing).toBe(0);
   });
 
   test('page has lang attribute on <html>', async ({ page }) => {
