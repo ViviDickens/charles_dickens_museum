@@ -18,6 +18,13 @@ End-to-end test suite for the public [Charles Dickens Museum](https://dickensmus
 | Performance | Load time under 10 s, no console errors on load |
 | Curiosity Shop | Shop page title, notice and logo |
 
+## Known site defects
+
+The suite found two accessibility issues on the live site. Their tests are marked with `test.fail()`: they run on every build and report an expected failure, and Playwright flags them as soon as the site is fixed.
+
+- The homepage has two visible `<h1>` elements. The "Oliver Twist" section heading should be an `<h2>`.
+- The footer payment icons (Visa, Mastercard, Apple Pay...) have no `alt` attribute.
+
 ## Project structure
 
 ```
